@@ -4,3 +4,6 @@
 
 ## การ์ดใบที่2
 <img width="687" height="1024" alt="a6963371-2fde-466a-b17b-490132b2e466" src="https://github.com/user-attachments/assets/566be4ba-fa8d-4faf-9104-6da5b53e215c" />
+
+## การ์ดใบที่3
+<img width="900" height="1024" alt="656e0619-eeb9-410c-9eb2-28482250a909" src="https://github.com/user-attachments/assets/609988cf-ce62-4794-b5b5-ec6ce8e0c1af" />
